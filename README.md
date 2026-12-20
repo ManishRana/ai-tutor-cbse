@@ -123,6 +123,10 @@ This is retrieval by chapter. There are no embeddings and no vector database, an
 - Each login code can spend your API credit. Share codes only with people you know.
 - An AI tutor can be wrong. Tell parents, and look at the transcripts yourself.
 
+## Licence
+
+The code is under the [MIT License](LICENSE): use it, change it and share it, as long as you keep the copyright notice. The licence does not cover NCERT's books.
+
 ## Book content
 
 Textbook names and text belong to NCERT. This project is not affiliated with NCERT or CBSE. Do not publish the files you build in `corpus-src/` or `books/pdf/`.
