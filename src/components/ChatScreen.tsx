@@ -278,9 +278,9 @@ export default function ChatScreen({ subject }: { subject: Subject }) {
           aria-label="Hold to talk">{sttBusy ? '⏳' : '🎤'}</button>
         <input value={input} onChange={e => setInput(e.target.value)} onKeyDown={e => e.key === 'Enter' && send(input)}
           placeholder={recording ? 'Listening…' : sttBusy ? 'One moment…' : 'Type here…'}
-          className="flex-1 border-2 border-[#BFD4FF] focus:border-sky-400 outline-none rounded-full px-4 text-lg bg-[#F6F9FF] placeholder:text-[#9FB2D8]" />
+          className="flex-1 min-w-0 border-2 border-[#BFD4FF] focus:border-sky-400 outline-none rounded-full px-4 text-lg bg-[#F6F9FF] placeholder:text-[#9FB2D8]" />
         <button onClick={() => send(input)} disabled={busy}
-          className={`bg-gradient-to-br ${grad} text-white rounded-full w-14 h-14 text-xl font-bold shadow-lg disabled:opacity-50 active:scale-95`}
+          className={`bg-gradient-to-br ${grad} text-white rounded-full w-14 h-14 shrink-0 text-xl font-bold shadow-lg disabled:opacity-50 active:scale-95`}
           aria-label="Send">➤</button>
       </footer>
     </main>
