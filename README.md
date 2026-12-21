@@ -1,8 +1,25 @@
 # AI Tutor for CBSE Class 5
 
-A patient tutor that a child can type or talk to, in English and Hindi. It teaches from the child's own NCERT textbooks and asks guiding questions before it gives answers. Parents can read every conversation.
+I'm Manish, proud dad of Maahi and Mahdav. I built this tutor for Maahi, who is in Class 5. It's in its testing phase: she uses it for her homework and revision, and it changes almost every week based on what she tells me.
 
-It covers Maths, English, Hindi, EVS and a vocabulary game. To use it for another class, see [docs/other-classes.md](docs/other-classes.md).
+## The story so far
+
+Maahi learns best when someone asks her the right question instead of handing her the answer. Tuition rarely works that way, and the chatbots we tried just gave answers. They didn't know her NCERT books, and I couldn't see what she was learning. So in July 2026 I started building one for her.
+
+**The first version ran on my own laptop.** I wanted it free and private, with nothing leaving the house. It didn't survive the hardware: the graphics card produced garbage, and running large models on the processor shut the laptop down three times. The idea was right; the approach wasn't.
+
+**Then Y Combinator published ["The Primer"](https://www.ycombinator.com/rfs#the-primer)**, a request for a personal AI tutor for every child. It was what I'd been building at home, so I rebuilt it properly: Claude for the teaching, Sarvam AI for Hindi and English voice, and her real textbooks as the source.
+
+**Most features exist because Maahi ran into something.** The voice read "##" aloud as "hashtag hashtag". Hindi numbers crept into English sentences. Long answers got skipped, so the tutor learned to draw. A homework sheet was easier to photograph than to type. Each of those became a fix, usually the same day.
+
+It covers Maths, English, Hindi and EVS for Class 5. If you have a child in another class, [docs/other-classes.md](docs/other-classes.md) explains how to set it up for their books.
+
+## Screenshots
+
+| | |
+|---|---|
+| ![Home screen](docs/screenshots/home.jpg) <br> Choosing a subject | ![A tutor reply with a drawing](docs/screenshots/tutor-reply.jpg) <br> A tutor reply with a drawing, as parents see it |
+| ![Voice mode](docs/screenshots/voice.jpg) <br> Voice mode | ![Parent view](docs/screenshots/parent.jpg) <br> What parents see |
 
 ## What it does
 
